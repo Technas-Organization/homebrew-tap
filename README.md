@@ -19,5 +19,5 @@ script) are in the README of that repository.
 technas-python runs it at each `vX.Y.Z` tag and pushes the result here. By hand:
 
 ```bash
-python3 scripts/update_formula.py 0.5.0
+python3 scripts/update_formula.py 0.6.0
 ```

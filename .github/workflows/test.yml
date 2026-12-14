@@ -18,13 +18,9 @@ jobs:
       matrix:
         os: [macos-latest, ubuntu-latest]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: Homebrew/actions/setup-homebrew@main
-      - name: Install from this checkout
-        run: |
-          mkdir -p "$(brew --repository)/Library/Taps/technas-organization"
-          rm -rf "$(brew --repository)/Library/Taps/technas-organization/homebrew-tap"
-          cp -R "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/technas-organization/homebrew-tap"
-          brew install technas-organization/tap/technas
+      # setup-homebrew links this checkout as the tap technas-organization/tap.
+      - run: brew install technas-organization/tap/technas
       - run: brew test technas-organization/tap/technas
       - run: technas --version
