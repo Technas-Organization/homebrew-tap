@@ -4,8 +4,8 @@ class Technas < Formula
 
   desc "Command-line tool and SDK for Technas: WhatsApp bots, payments, accounts, AI"
   homepage "https://github.com/Technas-Organization/technas-python"
-  url "https://github.com/Technas-Organization/technas-python/archive/refs/tags/v0.80.0.tar.gz"
-  sha256 "2f0d7543cf629ae2365b5a553f9ca3b85b54f7be64c1895b1806583ddfb4611d"
+  url "https://github.com/Technas-Organization/technas-python/archive/refs/tags/v0.81.0.tar.gz"
+  sha256 "5c632cc7bd8718ee4f5d8b3f3f627adff2d74366c62590c751592ae0b1165ef3"
   license "MIT"
 
   depends_on "python@3.13"
