@@ -4,15 +4,15 @@ class Technas < Formula
 
   desc "Command-line tool and SDK for Technas: WhatsApp bots, payments, accounts, AI"
   homepage "https://github.com/Technas-Organization/technas-python"
-  url "https://github.com/Technas-Organization/technas-python/archive/refs/tags/v0.92.0.tar.gz"
-  sha256 "f1450cb4c2f52c7bb7ffc0b921423ffcf4ba0f60559bc67f581af1da6aa2e8ae"
+  url "https://github.com/Technas-Organization/technas-python/archive/refs/tags/v0.93.0.tar.gz"
+  sha256 "b205f359db80cc9ae127e43a0fdca9fb3c46854185d104bd7eb42e13285a8d8c"
   license "MIT"
 
   depends_on "python@3.13"
 
   resource "anyio" do
-    url "https://files.pythonhosted.org/packages/a1/98/7e457a3b014976887a050561955c0b76e1e7e2d6e27b78ecef2ef80518f2/anyio-4.16.0.tar.gz"
-    sha256 "59bb03251907983d1603d27c3087ddb1e93299ea2163adcdba37899a4fb12ffb"
+    url "https://files.pythonhosted.org/packages/ce/19/fa55962e25ecd5e897310590262162001f34e4e3b2f411864d1da59e66e1/anyio-4.17.0.tar.gz"
+    sha256 "2515199c94f945303809de7ec0437b677bee5d6e3900542e3b2d3c437aa39a87"
   end
 
   resource "certifi" do
